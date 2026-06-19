@@ -70,3 +70,26 @@ This room helped me see the full map of where this journey
 can go. My current interest leans toward offensive security 
 and penetration testing, but understanding all the roles 
 means I can make a more informed decision as I progress.
+
+---
+# TryHackMe — Inside a Computer System
+**Date completed:** June 2026
+**Points earned:** 16 | **Tasks completed:** 4
+
+## What this room covered
+A look under the hood of how a computer actually works —
+the core hardware components and how they work together to
+process and store information.
+
+## What I learned
+- The role of the CPU, RAM, and storage in processing data
+- How the motherboard connects everything together
+- The difference between volatile and non-volatile memory
+- Why understanding hardware matters for security (you can't
+  secure what you don't understand)
+
+## My takeaway
+Security isn't just about software and networks — it starts
+with understanding the machine itself. Knowing how data moves
+through hardware makes it easier to spot where things can go
+wrong.
